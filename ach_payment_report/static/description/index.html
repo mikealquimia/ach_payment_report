@@ -1,0 +1,138 @@
+<section class="oe_container">
+
+    <div class="oe_row oe_spaced" style="text-align:center; padding: 20px 0;">
+        <img src="icon.png" style="width:84px;height:84px;border-radius:50%;" alt="ACH Alchemical Code"/>
+        <h1 style="margin-top:10px;">Payment Sales Report</h1>
+        <h4 style="color:#8B5E34;">One report to see every sale, invoice, advance and payment of the day</h4>
+    </div>
+
+    <!-- ==================== FEATURE GRID ==================== -->
+    <div class="oe_row oe_spaced">
+        <table style="width:100%; text-align:center;">
+            <tr>
+                <td>Daily cash-sale report</td>
+                <td>Advances &amp; down payments</td>
+                <td>Journal breakdown</td>
+                <td>Odoo 19</td>
+            </tr>
+        </table>
+    </div>
+
+    <h2 style="text-align:center; margin-top:30px;">Stop reconstructing the day's cash position by hand</h2>
+    <p style="text-align:center; color:#555;">Payment Sales Report adds one wizard that prints a single PDF with every sale confirmed today, every invoice paid, partially paid or still unpaid, and a breakdown of what came in through each journal.</p>
+
+    <!-- ==================== FEATURE BLOCKS (emoji + title + text) ==================== -->
+    <div class="oe_row oe_spaced">
+        <table style="width:100%;">
+            <tr>
+                <td style="width:50%; vertical-align:top; padding:15px;">
+                    <h3>&#128200; Sale of day</h3>
+                    <p>Every sale order confirmed on the selected date, with its total, the advances/payments already received and the residual still owed &#8212; in one table.</p>
+                </td>
+                <td style="width:50%; vertical-align:top; padding:15px;">
+                    <h3>&#128179; Invoices paid, partial or pending</h3>
+                    <p>Three separate tables for invoices fully paid, partially paid, or still without any payment &#8212; each with sale order, invoice, partner and amounts.</p>
+                </td>
+            </tr>
+            <tr>
+                <td style="width:50%; vertical-align:top; padding:15px;">
+                    <h3>&#127974; Withholding / retention aware</h3>
+                    <p>Mark a payment journal as a withholding/retention journal and the report separates that amount from the regular payment column automatically.</p>
+                </td>
+                <td style="width:50%; vertical-align:top; padding:15px;">
+                    <h3>&#128260; Built on top of Sales Advances</h3>
+                    <p>Reads the down payments recorded by our Sales Advances module (ach_payment_sale) directly, so advances taken against a sale order show up on the same report as invoiced payments.</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ==================== HOW IT WORKS ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">How it works</h2>
+    <table style="width:100%;">
+        <tr>
+            <td style="width:5%; font-size:22px; font-weight:bold; color:#8B5E34;">1</td>
+            <td><strong>Open Sales &#8594; Cash Sale.</strong> Pick the date to report on and the sales journal(s) to include.</td>
+        </tr>
+        <tr>
+            <td style="width:5%; font-size:22px; font-weight:bold; color:#8B5E34;">2</td>
+            <td><strong>Click PDF.</strong> The report is generated on the fly from your real sale orders, invoices and payments &#8212; no manual data entry.</td>
+        </tr>
+        <tr>
+            <td style="width:5%; font-size:22px; font-weight:bold; color:#8B5E34;">3</td>
+            <td><strong>Read the five tables.</strong> Sale of day, invoices partially paid, invoices without payment, invoices paid, and a payment total per journal &#8212; each with its own subtotal row.</td>
+        </tr>
+    </table>
+
+    <!-- ==================== SCREENSHOTS ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">See it in Odoo 19</h2>
+    <table style="width:100%;">
+        <tr>
+            <td style="width:50%; padding:10px;">
+                <img src="screenshot_wizard.png" style="width:100%; border:1px solid #ddd;" alt="Cash Sale wizard open from the Sales menu, with date and journal fields"/>
+                <p style="text-align:center; color:#777;">The Cash Sale wizard, opened from Sales &#8594; Cash Sale</p>
+            </td>
+            <td style="width:50%; padding:10px;">
+                <img src="screenshot_wizard_filled.png" style="width:100%; border:1px solid #ddd;" alt="Cash Sale wizard with the Sales journal selected, ready to print"/>
+                <p style="text-align:center; color:#777;">Journal selected and ready to print</p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="padding:10px;">
+                <img src="screenshot_report.png" style="width:100%; border:1px solid #ddd;" alt="Generated Payment Sales Report showing real sale, payment and journal totals across all five tables"/>
+                <p style="text-align:center; color:#777;">The generated report: sale of day, partial/paid/unpaid invoices and journal totals, all with real figures</p>
+            </td>
+        </tr>
+    </table>
+
+    <!-- ==================== WHY THIS MODULE ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">Why this module</h2>
+    <table style="width:100%;">
+        <tr>
+            <td style="width:5%; color:green; font-weight:bold;">&#10003;</td>
+            <td><strong>No spreadsheet reconciliation.</strong> The report reads live from sale orders, invoices and payments &#8212; the numbers always match what is posted in Accounting.</td>
+        </tr>
+        <tr>
+            <td style="width:5%; color:green; font-weight:bold;">&#10003;</td>
+            <td><strong>Advances included, not just invoices.</strong> Down payments taken directly against a sale order (via Sales Advances) appear alongside invoiced payments in the same "Sale of day" table.</td>
+        </tr>
+        <tr>
+            <td style="width:5%; color:green; font-weight:bold;">&#10003;</td>
+            <td><strong>Retention/withholding separated automatically.</strong> Flag a journal as Ret/Ext once, and every report from then on splits that amount out instead of mixing it with regular payments.</td>
+        </tr>
+    </table>
+
+    <!-- ==================== REQUIREMENTS ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">Requirements</h2>
+    <table style="width:100%; border-collapse:collapse;">
+        <tr style="border-bottom:1px solid #ddd;">
+            <td style="padding:6px; font-weight:bold;">Odoo version</td>
+            <td style="padding:6px;">19.0 (Community or Enterprise)</td>
+        </tr>
+        <tr style="border-bottom:1px solid #ddd;">
+            <td style="padding:6px; font-weight:bold;">Dependencies</td>
+            <td style="padding:6px;">Sales, Accounting, Sales Management, and our Sales Advances module (ach_payment_sale)</td>
+        </tr>
+        <tr style="border-bottom:1px solid #ddd;">
+            <td style="padding:6px; font-weight:bold;">Interface language</td>
+            <td style="padding:6px;">English source with Spanish (Latin America), French and Portuguese (Brazil) translations included.</td>
+        </tr>
+    </table>
+
+    <!-- ==================== FAQ ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">Frequently asked questions</h2>
+    <p><strong>Does it need our Sales Advances module?</strong><br/>Yes &#8212; Payment Sales Report depends on ach_payment_sale (Sales Advances) to show down payments taken directly against a sale order in the "Sale of day" table.</p>
+    <p><strong>Can I report on more than one sales journal at once?</strong><br/>Yes, the Journal field on the wizard accepts several sales journals, and the report combines them for the selected date.</p>
+    <p><strong>What is the "Ret/Ext" flag on a journal?</strong><br/>It marks that journal as a withholding/retention journal. Payments booked through it are reported separately from regular payments in every table of the report.</p>
+
+    <!-- ==================== FIXED FOOTER — DO NOT CHANGE ==================== -->
+    <div class="oe_row oe_spaced" style="text-align:center; margin-top:40px; padding-top:20px; border-top:1px solid #eee;">
+        <img src="icon.png" style="width:48px;height:48px;border-radius:50%;" alt="ACH Alchemical Code"/>
+        <p style="font-weight:bold; margin-top:8px;">ACH Alchemical Code</p>
+        <p style="color:#777;">
+            Questions before you buy, or need support after installing?<br/>
+            Contact us: mikealquimia@gmail.com
+        </p>
+    </div>
+
+</section>

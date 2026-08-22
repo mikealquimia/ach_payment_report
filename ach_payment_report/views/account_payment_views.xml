@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="account_payment_report_payment_sale_view_form" model="ir.ui.view">
+        <field name="name">Payment Report in Payment</field>
+        <field name="model">account.payment</field>
+        <field name="inherit_id" ref="account.view_account_payment_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='date']" position="before">
+                <field name="payment_date_real"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
