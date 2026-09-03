@@ -16,7 +16,7 @@
     'support': 'mikealquimia@gmail.com',
     'license': 'OPL-1',
 
-    'price': 15.84,
+    'price': 10.00,
     'currency': 'USD',
     'images': ['static/description/banner.png'],
 
